@@ -1,0 +1,17 @@
+jump count
+number of jump
+can only jump in number is greater than 0
+every jump lowers counter by 1
+resets back to max jump counter one you touch floor
+
+
+
+can jump timer
+
+events
+
+onTriggerEnter2D ground check
+ - reset jumps
+
+potential problem
+ - running off ledge will still leave character with 2 jumps but in mid air

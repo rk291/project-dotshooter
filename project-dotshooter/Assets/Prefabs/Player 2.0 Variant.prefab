@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1730598161738144267
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5446052969023631043, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342252, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342252, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342253, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -9095717837082945937, guid: bd3cb4af8406d4436a2ae8c2aafe1f8d, type: 3}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.7733057
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.3767703
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342254, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5446052969236342258, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+      propertyPath: m_Name
+      value: Player 2.0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+--- !u!1 &6021336383507120121 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5446052969236342258, guid: decd22f6f7176ba44aa7c5a44677c246, type: 3}
+  m_PrefabInstance: {fileID: 1730598161738144267}
+  m_PrefabAsset: {fileID: 0}
+--- !u!70 &977494002
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6021336383507120121}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 1, y: 2}
+  m_Direction: 0
