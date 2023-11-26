@@ -4,7 +4,9 @@ using UnityEngine;
 public class ChemicalReactor
 {
     [SerializeField] private ChemicalType chemicalType;
+    public StatusEffects currentStatus;
     public List<Chemical> chemicalStack = new List<Chemical>(); // TO DO: Change this to an array of 3 elements later.
+    public bool isReacting = false;
 
     public ChemicalReactor()
     {
@@ -15,7 +17,7 @@ public class ChemicalReactor
 
     public void React()
     {
-
+        isReacting = true;
     }
 
     public void AddChemical(Chemical chemical)
@@ -30,6 +32,12 @@ public class ChemicalReactor
             CheckForNeutralization(chemical);
             chemicalStack.Add(c);
         }
+        foreach(Chemical c in chemicalStack)
+        {
+            if (c.GetChemicalType() == ChemicalType.Neutral)
+                return;
+        }
+        React();
     }
 
     public void CheckForNeutralization(Chemical neutralizer)

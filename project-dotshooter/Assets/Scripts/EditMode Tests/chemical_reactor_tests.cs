@@ -16,21 +16,6 @@ public class chemical_reactor_tests
 
     // A Test behaves as an ordinary method
     [Test]
-    public void chemical_reactor_fire_chemical_stack_increased()
-    {
-        /*
-        //Arrange
-        ChemicalReactor reactor = new ChemicalReactor();
-        int expected = 1;
-        //Act
-        reactor.React(ChemicalType.Fire);
-        //Assert
-        Assert.AreEqual(expected, reactor.fireStack, 
-            message: "The chemical stack should have increased up to one, but it did not.");
-        */
-    }
-
-    [Test]
     public void chemical_reactor_add_fire_to_chemical_stack()
     {
         //Arrange
@@ -49,7 +34,7 @@ public class chemical_reactor_tests
     }
 
     [Test]
-    public void chemical_reactor_add_fire_to_chemical_stack_with_water_in_it()
+    public void chemical_reactor_should_neutralize_water_when_fire_added()
     {
         //Arrange
         ChemicalReactor reactor = new ChemicalReactor();
@@ -68,7 +53,7 @@ public class chemical_reactor_tests
     }
 
     [Test]
-    public void chemical_reactor_add_water_to_chemical_stack_with_fire_in_it()
+    public void chemical_reactor_should_neutralize_fire_when_water_added()
     {
         //Arrange
         ChemicalReactor reactor = new ChemicalReactor();
@@ -86,5 +71,40 @@ public class chemical_reactor_tests
         Assert.AreEqual(ChemicalType.Neutral, reactor.chemicalStack[2].GetChemicalType());
     }
 
+    [Test]
+    public void chemical_reaction_should_not_cause_chemical_reaction_when_neutral_present()
+    {
+        //Arrange
+        ChemicalReactor reactor = new ChemicalReactor();
+        Chemical fireChem1 = new Chemical(ChemicalType.Fire);
+        Chemical fireChem2 = new Chemical(ChemicalType.Fire);
+        ConfirmReactorIsNeutral(reactor);
+
+        //Act
+        reactor.AddChemical(fireChem1);
+        reactor.AddChemical(fireChem2);
+
+        //Assert
+        Assert.AreEqual(false, reactor.isReacting);
+    }
+
+    [Test]
+    public void chemical_reaction_should_occur_without_neutral_present()
+    {
+        //Arrange
+        ChemicalReactor reactor = new ChemicalReactor();
+        Chemical fireChem1 = new Chemical(ChemicalType.Fire);
+        Chemical fireChem2 = new Chemical(ChemicalType.Fire);
+        Chemical fireChem3 = new Chemical(ChemicalType.Fire);
+        ConfirmReactorIsNeutral(reactor);
+        
+        //Act
+        reactor.AddChemical(fireChem1);
+        reactor.AddChemical(fireChem2);
+        reactor.AddChemical(fireChem3);
+
+        //Assert
+        Assert.AreEqual(true, reactor.isReacting);
+    }
 
 }

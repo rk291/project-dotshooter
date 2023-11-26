@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 780.8
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Test Runner
   m_RootView: {fileID: 4}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -74,7 +74,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 200}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 134
+  controlID: 127
 --- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -170,7 +170,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 200}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 18
+  controlID: 23
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -195,7 +195,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 19
+  controlID: 24
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -220,7 +220,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 92
+  controlID: 25
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -357,7 +357,7 @@ MonoBehaviour:
     m_LastAppliedPresetName: Default
     m_SaveData: []
   m_Spl:
-    ID: 140
+    ID: 138
     splitterInitialOffset: 0
     currentActiveSplitter: -1
     realSizes:
@@ -441,7 +441,7 @@ MonoBehaviour:
       name: project-dotshooter
       fullName: project-dotshooter
       resultStatus: 1
-      duration: 0.0859801
+      duration: 0.0132283
       messages: 
       output: 
       stacktrace: 
@@ -452,12 +452,12 @@ MonoBehaviour:
       categories: []
       parentId: 
       parentUniqueId: 
-    - id: 1004
-      uniqueId: '[EditModeTests][C:/dev/CityHill/Unity/project-dotshooter/Library/ScriptAssemblies/EditModeTests.dll][suite]'
+    - id: 1006
+      uniqueId: '[EditModeTests][C:/dev/project-dotshooter/project-dotshooter/Library/ScriptAssemblies/EditModeTests.dll][suite]'
       name: EditModeTests.dll
-      fullName: C:/dev/CityHill/Unity/project-dotshooter/Library/ScriptAssemblies/EditModeTests.dll
+      fullName: C:/dev/project-dotshooter/project-dotshooter/Library/ScriptAssemblies/EditModeTests.dll
       resultStatus: 1
-      duration: 0.031293
+      duration: 0.0018343
       messages: 
       output: 
       stacktrace: 
@@ -473,7 +473,7 @@ MonoBehaviour:
       name: chemical_reactor_tests
       fullName: chemical_reactor_tests
       resultStatus: 1
-      duration: 0.0294998
+      duration: 0.0010844
       messages: 
       output: 
       stacktrace: 
@@ -484,12 +484,46 @@ MonoBehaviour:
       categories: []
       parentId: 1004
       parentUniqueId: '[EditModeTests][C:/dev/CityHill/Unity/project-dotshooter/Library/ScriptAssemblies/EditModeTests.dll][suite]'
+    - id: 1005
+      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reaction_should_not_cause_chemical_reaction_when_neutral_present]
+      name: chemical_reaction_should_not_cause_chemical_reaction_when_neutral_present
+      fullName: chemical_reactor_tests.chemical_reaction_should_not_cause_chemical_reaction_when_neutral_present
+      resultStatus: 0
+      duration: 0
+      messages: 
+      output: 
+      stacktrace: 
+      notRunnable: 0
+      ignoredOrSkipped: 0
+      description: 
+      isSuite: 0
+      categories:
+      - Uncategorized
+      parentId: 1001
+      parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
+    - id: 1006
+      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reaction_should_occur_without_neutral_present]
+      name: chemical_reaction_should_occur_without_neutral_present
+      fullName: chemical_reactor_tests.chemical_reaction_should_occur_without_neutral_present
+      resultStatus: 0
+      duration: 0
+      messages: 
+      output: 
+      stacktrace: 
+      notRunnable: 0
+      ignoredOrSkipped: 0
+      description: 
+      isSuite: 0
+      categories:
+      - Uncategorized
+      parentId: 1001
+      parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
     - id: 1003
       uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_add_fire_to_chemical_stack]
       name: chemical_reactor_add_fire_to_chemical_stack
       fullName: chemical_reactor_tests.chemical_reactor_add_fire_to_chemical_stack
       resultStatus: 1
-      duration: 0.0143953
+      duration: 0.0166543
       messages: 
       output: 
       stacktrace: 
@@ -502,11 +536,11 @@ MonoBehaviour:
       parentId: 1001
       parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
     - id: 1004
-      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_add_fire_to_chemical_stack_with_water_in_it]
-      name: chemical_reactor_add_fire_to_chemical_stack_with_water_in_it
-      fullName: chemical_reactor_tests.chemical_reactor_add_fire_to_chemical_stack_with_water_in_it
-      resultStatus: 1
-      duration: 0.0005084
+      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_should_neutralize_fire_when_water_added]
+      name: chemical_reactor_should_neutralize_fire_when_water_added
+      fullName: chemical_reactor_tests.chemical_reactor_should_neutralize_fire_when_water_added
+      resultStatus: 0
+      duration: 0
       messages: 
       output: 
       stacktrace: 
@@ -518,12 +552,12 @@ MonoBehaviour:
       - Uncategorized
       parentId: 1001
       parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
-    - id: 1005
-      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_add_water_to_chemical_stack_with_fire_in_it]
-      name: chemical_reactor_add_water_to_chemical_stack_with_fire_in_it
-      fullName: chemical_reactor_tests.chemical_reactor_add_water_to_chemical_stack_with_fire_in_it
-      resultStatus: 1
-      duration: 0.0003226
+    - id: 1003
+      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_should_neutralize_water_when_fire_added]
+      name: chemical_reactor_should_neutralize_water_when_fire_added
+      fullName: chemical_reactor_tests.chemical_reactor_should_neutralize_water_when_fire_added
+      resultStatus: 0
+      duration: 0
       messages: 
       output: 
       stacktrace: 
@@ -535,30 +569,13 @@ MonoBehaviour:
       - Uncategorized
       parentId: 1001
       parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
-    - id: 1002
-      uniqueId: EditModeTests.dll/chemical_reactor_tests/[EditModeTests][chemical_reactor_tests.chemical_reactor_fire_chemical_stack_increased]
-      name: chemical_reactor_fire_chemical_stack_increased
-      fullName: chemical_reactor_tests.chemical_reactor_fire_chemical_stack_increased
-      resultStatus: 1
-      duration: 0.0001304
-      messages: 
-      output: 
-      stacktrace: 
-      notRunnable: 0
-      ignoredOrSkipped: 0
-      description: 
-      isSuite: 0
-      categories:
-      - Uncategorized
-      parentId: 1001
-      parentUniqueId: EditModeTests.dll/[EditModeTests][chemical_reactor_tests][suite]
-    m_ResultText: chemical_reactor_add_water_to_chemical_stack_with_fire_in_it (0.000s)
+    m_ResultText: chemical_reaction_does_occur (0.000s)
     m_ResultStacktrace: 
     m_TestListState:
-      scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 9120e712
-      m_LastClickedID: 317137041
-      m_ExpandedIDs: 8100cf951d1fd8d99ee41075ffffff7f
+      scrollPos: {x: 0, y: 33}
+      m_SelectedIDs: 8b5dcada
+      m_LastClickedID: -624271989
+      m_ExpandedIDs: 8100cf951d1fd8d940df22e59ee41075ffffff7f
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -633,10 +650,10 @@ MonoBehaviour:
     m_VRangeLocked: 0
     hZoomLockedByDefault: 0
     vZoomLockedByDefault: 0
-    m_HBaseRangeMin: -411.6
-    m_HBaseRangeMax: 411.6
-    m_VBaseRangeMin: -231.5
-    m_VBaseRangeMax: 231.5
+    m_HBaseRangeMin: -392.80002
+    m_HBaseRangeMax: 392.80002
+    m_VBaseRangeMin: -221
+    m_VBaseRangeMax: 221
     m_HAllowExceedBaseRangeMin: 1
     m_HAllowExceedBaseRangeMax: 1
     m_VAllowExceedBaseRangeMin: 1
@@ -653,11 +670,11 @@ MonoBehaviour:
     m_DrawArea:
       serializedVersion: 2
       x: 0
-      y: 0
+      y: 21
       width: 887.6
-      height: 463
+      height: 442
     m_Scale: {x: 1, y: 1}
-    m_Translation: {x: 443.8, y: 231.5}
+    m_Translation: {x: 443.8, y: 221}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
@@ -665,9 +682,9 @@ MonoBehaviour:
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
       x: -443.8
-      y: -231.5
+      y: -221
       width: 887.6
-      height: 463
+      height: 442
     m_MinimalGUI: 1
   m_defaultScale: 1
   m_LastWindowPixelSize: {x: 1109.5, y: 578.75}
@@ -707,9 +724,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 06070000
+      m_SelectedIDs: 
       m_LastClickedID: 0
-      m_ExpandedIDs: 08fbffff
+      m_ExpandedIDs: 5eafffffb6afffff02b0ffff5ab0ffffa6bbffff0cbcffff26bdffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1285,14 +1302,14 @@ MonoBehaviour:
   m_LastFolders:
   - Assets/Scripts/Core/Chemistry System
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\dev\CityHill\Unity\project-dotshooter
+  m_LastProjectPath: C:\dev\project-dotshooter\project-dotshooter
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 82.20001}
-    m_SelectedIDs: a2630000
-    m_LastClickedID: 25506
-    m_ExpandedIDs: 000000007e630000806300008263000000ca9a3b
+    scrollPos: {x: 0, y: 66.20001}
+    m_SelectedIDs: 469e0000
+    m_LastClickedID: 40518
+    m_ExpandedIDs: 00000000249e0000369e0000389e000000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1320,7 +1337,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 000000007e6300008063000082630000
+    m_ExpandedIDs: 
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
