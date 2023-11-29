@@ -8,6 +8,13 @@ public class ChemicalReactor
     public List<Chemical> chemicalStack = new List<Chemical>(); // TO DO: Change this to an array of 3 elements later.
     public bool isReacting = false;
 
+    Dictionary<(ChemicalType, ChemicalType, ChemicalType), StatusEffects> recipes = new Dictionary<(ChemicalType, ChemicalType, ChemicalType), StatusEffects>();
+    (ChemicalType, ChemicalType, ChemicalType) ablazeRecipe = (new Chemical(ChemicalType.Fire).GetChemicalType(), new Chemical(ChemicalType.Fire).GetChemicalType(), new Chemical(ChemicalType.Fire).GetChemicalType());
+    public void InitializeDictionary()
+    {
+        recipes.Add(ablazeRecipe, StatusEffects.Ablaze);
+    }
+
     public ChemicalReactor()
     {
         chemicalStack.Add(new Chemical(ChemicalType.Neutral));
@@ -17,6 +24,9 @@ public class ChemicalReactor
 
     public void React()
     {
+        InitializeDictionary();
+        (ChemicalType, ChemicalType, ChemicalType) currentStackRecipe = (chemicalStack[0].GetChemicalType(), chemicalStack[1].GetChemicalType(), chemicalStack[2].GetChemicalType());
+        currentStatus = recipes[currentStackRecipe];
         isReacting = true;
     }
 

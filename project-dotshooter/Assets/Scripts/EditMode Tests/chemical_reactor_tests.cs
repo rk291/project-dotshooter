@@ -72,7 +72,7 @@ public class chemical_reactor_tests
     }
 
     [Test]
-    public void chemical_reaction_should_not_cause_chemical_reaction_when_neutral_present()
+    public void chemical_reactor_should_not_react_with_neutral_present()
     {
         //Arrange
         ChemicalReactor reactor = new ChemicalReactor();
@@ -89,7 +89,7 @@ public class chemical_reactor_tests
     }
 
     [Test]
-    public void chemical_reaction_should_occur_without_neutral_present()
+    public void chemical_reactor_should_react_without_neutral_present()
     {
         //Arrange
         ChemicalReactor reactor = new ChemicalReactor();
@@ -105,6 +105,25 @@ public class chemical_reactor_tests
 
         //Assert
         Assert.AreEqual(true, reactor.isReacting);
+    }
+
+    [Test]
+    public void chemical_reactor_set_ablaze_by_three_fire_chemicals()
+    {
+        //Arrange
+        ChemicalReactor reactor = new ChemicalReactor();
+        Chemical fireChem1 = new Chemical(ChemicalType.Fire);
+        Chemical fireChem2 = new Chemical(ChemicalType.Fire);
+        Chemical fireChem3 = new Chemical(ChemicalType.Fire);
+        ConfirmReactorIsNeutral(reactor);
+
+        //Act
+        reactor.AddChemical(fireChem1);
+        reactor.AddChemical(fireChem2);
+        reactor.AddChemical(fireChem3);
+
+        //Assert
+        Assert.AreEqual(StatusEffects.Ablaze, reactor.currentStatus);
     }
 
 }
